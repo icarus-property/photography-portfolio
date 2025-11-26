@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GJ Photography | Photography Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+
+    <header id="navbar">
+        <div class="logo">GJ Photography</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#gallery">Portfolio</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle">☰</div>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <h1>Capture the Moment</h1>
+        <p>Photography by Gab Isaac</p>
+        <a href="#gallery" class="btn">View Work</a>
+    </section>
+
+    <section id="gallery">
+        <h2 class="section-title">Selected Works</h2>
+        
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="nature">Nature</button>
+            <button class="filter-btn" data-filter="urban">Urban</button>
+            <button class="filter-btn" data-filter="portrait">Portrait</button>
+        </div>
+
+        <div class="gallery-grid">
+            <div class="gallery-item nature">
+                <img src="assets/images/IMG_0760.JPG" alt="Nature Shot">
+            </div>
+            <div class="gallery-item urban">
+                <img src="assets/images/IMG_20231122_142931676.jpg" alt="Urban Shot">
+            </div>
+            <div class="gallery-item portrait">
+                <img src="assets/images/IMG_20251116_101627034.jpg" alt="Portrait Shot">
+            </div>
+            <div class="gallery-item nature">
+                <img src="assets/images/IMG_0744.JPG" alt="Nature Shot">
+            </div>
+            <div class="gallery-item urban">
+                <img src="assets/images/IMG_20251001_113515081.jpg" alt="Urban Shot">
+            </div>
+            <div class="gallery-item portrait">
+                <img src="assets/images/IMG_20251116_101919010.jpg" alt="Portrait Shot">
+            </div>
+            <div class="gallery-item nature">
+                <img src="assets/images/DSC_0878.JPG" alt="Nature Shot">
+            </div>
+            <div class="gallery-item urban">
+                <img src="assets/images/IMG_20251017_095156528.jpg" alt="Urban Shot">
+            </div>
+            <div class="gallery-item portrait">
+                <img src="assets/images/IMG_20251116_103743085 (4).jpg" alt="Portrait Shot">
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <img src="assets/images/IMG_20251116_112229641.jpg" alt="Profile" class="about-img">
+        <div class="about-text">
+            <h2>About Me</h2>
+            <p>Hello! I'm Gab, a photographer with a passion for capturing the raw beauty of the world. Whether it's the quiet solitude of nature, the hustle of urban life, or the emotion in a portrait, I strive to tell stories through my lens.</p>
+            <p>Photography began for me as a casual curiosity, a way to simply capture moments. What started as an initial interest and a relaxed hobby has since blossomed into a genuine passion. I now find myself constantly deep-diving into the art and technical craft, eager to learn and experiment. I'm thoroughly enjoying the process of exploring light, composition, and storytelling. While I've grown significantly, I still embrace the journey of continuous learning, absorbing as much general knowledge as possible to refine my eye and skills.</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <form class="contact-form" onsubmit="event.preventDefault(); alert('Thank you for your message!');">
+            <div class="form-group">
+                <input type="text" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+                <input type="email" placeholder="Your Email" required>
+            </div>
+            <div class="form-group">
+                <textarea rows="5" placeholder="Message" required></textarea>
+            </div>
+            <button type="submit">Send Message</button>
+        </form>
+
+        <div class="social-links">
+            <a href="https://www.instagram.com/_by.icarus/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://github.com/icarus-property" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.facebook.com/gabisaac819" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 GJ Photography. All rights reserved.</p>
+    </footer>
+
+    <div class="lightbox" id="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img src="" alt="Lightbox Image" id="lightbox-img">
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
